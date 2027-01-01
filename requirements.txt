@@ -1,5 +1,5 @@
-agent-framework-core>=1.23.0
-agent-framework-foundry>=1.15.0
+agent-framework-core>=1.29.0
+agent-framework-foundry>=2.1.0
 agent-framework-devui
 agent-framework-ag-ui
 fastapi
